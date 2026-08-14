@@ -1,7 +1,7 @@
 {
   "name": "@project/a",
   "version": "1.0.0",
-  "description": "",
+  "description": "Repro package.json#lint-staged example",
   "license": "ISC",
   "author": "",
   "type": "module",
