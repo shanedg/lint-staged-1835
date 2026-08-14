@@ -1,4 +1,4 @@
-# lint-staged-repro
+# lint-staged-1835
 
 Repro for local package binaries not found via project-level configuration
 
